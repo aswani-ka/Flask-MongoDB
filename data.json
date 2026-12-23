@@ -2,7 +2,7 @@
     {
         "id": 101,
         "name": "Sony Johns",
-        "role": "Python Developer"
+        "role": "Senior Backend Developer"
     },
      {
         "id": 102,
@@ -23,5 +23,15 @@
         "id": 105,
         "name": "Krishna Kumar",
         "role": "FullStack Developer"
+    },
+     {
+        "id": 106,
+        "name": "Anjali Thomas",
+        "role": "Cloud Engineer"
+    },
+    {
+        "id": 107,
+        "name": "Arun Kumar",
+        "role": "DevOps Engineer"
     }
 ]
